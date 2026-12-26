@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://smooth-partners-519578.framer.app/sitemap.xml
